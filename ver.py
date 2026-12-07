@@ -1,0 +1,1 @@
+python -c "import pygame, numpy; print('pygame', pygame.__version__, 'numpy', numpy.__version__)"
