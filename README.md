@@ -31,7 +31,7 @@ Alongside the navigation simulator, the repository includes a **Toyota Corolla t
 ### ✨ Key Highlights
 
 - **5 Simultaneous Planning Agents** racing from distinct start coordinates to opposite goals on a `20 × 20` grid.
-- **Dynamic & Static Environments**: Perimeter + structured internal maze walls, `10` randomized obstacles per run, and `2` patrolling dynamic obstacles.
+- **Dynamic & Static Environments**: Perimeter + structured internal maze walls , `10` randomized obstacles per run, and `2` patrolling dynamic obstacles.
 - **Periodic Replanning**: All agents re-evaluate paths every `15` simulation steps to react to dynamic obstacles and moving peers.
 - **Live Telemetry Sidebar**: Displays real-time goal status (`✓`/`✗`), movement cost, collision counts, and cumulative planning time (`s`).
 - **Automated Best-Algorithm Scoring**: Ranks all 5 planners out of `100` using a weighted multi-objective evaluation metric when the simulation ends.
